@@ -20,7 +20,7 @@ Learn more about IAB Tech Lab here: [https://www.iabtechlab.com/](https://www.ia
 The IAB Tech Lab Programmatic Auction Definitions was developed by the Programmatic Auction Definitions subgroup, with inputs from Programmatic Supply Chain Working Group and Commit Group.
 
 #### Significant Contributions from: 
-Matt Davies, Bidswitch, Scott Kay, Microsoft, Simon Sorensen, Freewheel, Jana Meron, Lioness Strategies, Amit Shetty, Fox, Paul Bannister, Raptive, Chris Kane, Jounce Media, Neal Richter, Amazon Ads, David Sidman, Videostorm
+Matt Davies, Bidswitch, Scott Kay, Microsoft, Simon Sorensen, Freewheel, Jana Meron, Lioness Strategies, Amit Shetty, Fox, Paul Bannister, Raptive, Chris Kane, Jounce Media, Neal Richter, Amazon Ads, David Sidman, Videostorm, Brian May
 
 
 ### License
